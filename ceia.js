@@ -9,7 +9,7 @@ const form = $("picker-form");
 const amount = $("picker-amount");
 const variant = $("picker-variant");
 const decor = $("picker-decor");
-const storageKey = "patricia-di-fiori.natal-2026.ceia.v1" + (document.body.dataset.menuPrefix ? ".comparacao" : "");
+const storageKey = "patricia-di-fiori.natal-2026.ceia.v1";
 const countNodes = document.querySelectorAll("[data-count]");
 const dock = document.querySelector(".basket-dock");
 let store;
@@ -184,12 +184,6 @@ function renderBasket() {
   const body=$("basket-body");
   if (!lines.length) {
     body.innerHTML='<div class="empty-basket"><p>Sua ceia está vazia.</p><span>Escolha um menu para começar.</span><div><a href="salgados.html">Ver salgados</a><a href="doces.html">Ver doces</a></div></div>';
-    const prefix = document.body.dataset.menuPrefix;
-    if (prefix) {
-      for (const link of body.querySelectorAll(".empty-basket a")) {
-        link.setAttribute("href", prefix + link.getAttribute("href"));
-      }
-    }
     return;
   }
   const issues=restrictions(lines);
