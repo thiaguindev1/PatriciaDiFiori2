@@ -1,0 +1,97 @@
+:root {
+  --cacau: #422601; --cafe: #321d11; --caramelo: #ab8451; --rosa: #f0d4d4; --rosa-claro: #faedec; --rosa-escuro: #794b51;
+  --paper: #fffaf7; --wine: #533019; --wine-dark: #352010; --pinheiro: #58351a;
+  --cereja: #55321b; --creme: #fff7eb; --ouro: #dfbe84; --gold: #edd29b;
+  --line: #e2d1b8; --ink: #392b22; --muted: #66594d;
+}
+header { border-bottom: 3px double #d5b7ae; background: #fcf0ee; }
+.brand { background: var(--cacau); }
+.basket-top, .basket-dock { background: var(--cacau); border-color: #81572c; }
+.basket-top:hover, .basket-dock:hover { background: var(--cafe); }
+.hero { color: var(--cacau); background: var(--rosa); }
+.hero::before { background: radial-gradient(ellipse at 18% 18%, #f7e5e0, transparent 66%), var(--rosa); }
+.hero::after, .photo-mast::after, footer::before {
+  height: 4px; background: linear-gradient(90deg,#d4b298,#e4c2be 40%,#edcfc9 70%,#cda98d);
+  border-block: 1px solid #a58253;
+}
+.hero-inside { min-height: clamp(505px,39vw,585px); }
+.hero-copy { max-width: 45%; }
+.hero h1 em { color: var(--rosa-escuro); }
+.hero-copy > p, .photo-mast p { color: #523e35; }
+.hero-actions .primary { background: var(--cacau); color: #fff8f4; border-color: var(--cacau); }
+.hero-actions .primary:hover { background: var(--cafe); }
+.hero .deadline, .hero .deadline .icon, .photo-mast .mast-date, .photo-mast .breadcrumb { color: #594035; }
+.hero .eyebrow, .photo-mast .eyebrow { color: var(--rosa-escuro); }
+.hero-guide { display: inline-flex; align-items: center; min-height: 44px; margin-top: .4rem; color: #67443a; text-decoration: underline; text-underline-offset: .3em; font-size: .88rem; }
+.hero-photo {
+  inset: 30px max(var(--gutter),calc((100% - 1360px) / 2)) 34px auto;
+  width: 43%; height: auto; max-width: 665px;
+  mask-image: none; border: 2px solid #f9ede4;
+  outline: 1px solid #c99d61; outline-offset: 6px;
+  border-radius: 49% 49% 6px 6px / 27% 27% 6px 6px;
+}
+.hero-photo img { border-radius: inherit; object-position: 58% 55%; }
+.hero-photo::after { display: none; }
+.hero-inside::before { inset: 12px 13px 18px; border-color: #c99d6152; }
+.hero-inside::after, .mast-layout::after, footer::after { content: none; }
+.natal-pendentes { left: 36%; width: clamp(100px, 12vw, 178px); }
+.photo-mast { color: var(--cacau); }
+.pagina-doces .photo-mast { background: linear-gradient(115deg,#f7e3e2,var(--rosa)); }
+.pagina-salgados .photo-mast { background: linear-gradient(115deg,#f4e2db,#ecd0cd); }
+.mast-pair img { outline-color: var(--ouro); }
+.menu-card.salgados::after { background: linear-gradient(90deg,#38200df2,#36210fbd 38%,#35220d0a); }
+.menu-card.doces::after { background: linear-gradient(90deg,#4b2a21f2,#43261cbd 38%,#4020190a); }
+.marca-guia { border-block: 1px solid #e6ccca; background: var(--rosa-claro); }
+.guia-layout { padding-block: clamp(2.75rem,5vw,5rem); display: grid; grid-template-columns: .8fr 1.2fr; gap: 8%; }
+.guia-layout h2 { color: var(--wine); font: 500 clamp(3.05rem,5vw,4.8rem)/.98 var(--serif); letter-spacing: -.045em; }
+.guia-layout > div:first-child p { max-width: 30ch; margin-top: .85rem; }
+.guia-opcoes details { border-top: 1px solid #c7a88c; }
+.guia-opcoes details:last-child { border-bottom: 1px solid #c7a88c; }
+.guia-opcoes summary { cursor: pointer; color: var(--wine); padding: .95rem 0; font-weight: 600; }
+.guia-opcoes details p { max-width: 57ch; }
+.guia-opcoes a { display: inline-flex; align-items: center; min-height: 44px; color: var(--wine); text-decoration: underline; text-underline-offset: .24em; font-weight: 600; margin-bottom: .4rem; }
+.empresa { background: #fffaf7; border-top: 0; }
+.empresa-foto { position: relative; }
+.empresa-foto .selo-marca { position: absolute; right: -15px; bottom: 37px; width: 78px; height: 78px; border-radius: 50%; border: 2px solid #edcc93; }
+footer { background: radial-gradient(ellipse at 76% 5%, #5d3c1e, transparent 60%), #38220c; }
+.foot { padding-right: var(--gutter); }
+.pagina-salgados .collection-heading h2 { color: var(--cacau); }
+.photo-catalog .dish { background: #fffdf9; border: 1px solid #e1d3c0; border-radius: 8px; overflow: hidden; }
+.photo-catalog .dish-photo { border-radius: 0; }
+.photo-catalog .dish-info { padding: 1rem 1.05rem 1.25rem; }
+.dish-add { color: var(--cacau); border-color: #baa184; }
+.busca-menu { background: var(--rosa-claro); border: 1px solid #dfc7c4; border-radius: 6px; margin-bottom: 2rem; padding: 1rem 1.2rem; display: grid; grid-template-columns: auto minmax(0,36rem); align-items: center; column-gap: 1.4rem; justify-content: start; }
+.busca-menu label { font: 500 1.8rem/1.15 var(--serif); color: var(--cacau); }
+.busca-campo { display: flex; gap: .45rem; }
+.busca-campo input { min-width: 0; width: 100%; min-height: 44px; background: #fffcf8; border: 1px solid #a78c70; border-radius: 4px; padding: .5rem .8rem; font-size: 1rem; }
+.busca-campo button { background: none; border: 0; color: var(--wine); font-size: .95rem; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; }
+.busca-resultado:not(:empty) { margin-top: .5rem; grid-column: 1 / -1; }
+.ceia-pair { border-color: #dabfba; border-left-color: var(--rosa-escuro); background: var(--rosa-claro); }
+.ceia-pair h3, .pair-offer strong { color: var(--cacau); }
+.pair-note { color: #624b3b; }
+.pair-offer button { background: var(--cacau); }
+.pair-offer button:hover { background: var(--cafe); }
+@media(min-width: 681px) and (max-width: 850px) {
+  .hero-copy { max-width: 48%; }
+  .hero-photo { width: 40%; }
+  .hero h1 { font-size: 4.7rem; }
+}
+@media(max-width: 680px) {
+  .hero { display: flex; flex-direction: column; }
+  .hero-photo { position: relative; inset: auto; width: calc(100% - 3.7rem); height: clamp(155px,41vw,220px); margin: 1.55rem auto 0; z-index: auto; border-width: 1px; outline-offset: 4px; }
+  .hero-photo img { object-position: 55% 53%; }
+  .natal-pendentes { left: 0; width: 76px; }
+  .hero-inside { min-height: auto; padding: 1.4rem 1.7rem 1.25rem; }
+  .hero-copy { max-width: none; }
+  .hero h1 { font-size: clamp(3.5rem,13vw,5rem); }
+  .hero h1 em { display: inline; white-space: nowrap; }
+  .hero-actions { margin-top: .9rem; }
+  .hero-guide { margin-top: .2rem; }
+  .guia-layout { grid-template-columns: 1fr; gap: 1.4rem; }
+  .guia-layout > div:first-child p { max-width: 37ch; }
+  .busca-menu { grid-template-columns: 1fr; row-gap: .55rem; padding: 1rem; }
+  .menu-card.salgados::after { background: linear-gradient(0deg,#38200e,#39210eba 48%,#32190a0b); }
+  .menu-card.doces::after { background: linear-gradient(0deg,#46261d,#43261bbd 48%,#46231b0b); }
+  .empresa-foto .selo-marca { right: -8px; width: 64px; height: 64px; }
+}
+@media print { .busca-menu,.hero-guide { display: none; } }

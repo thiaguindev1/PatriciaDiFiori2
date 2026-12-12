@@ -1,0 +1,196 @@
+:root {
+  --pinheiro: #173e32;
+  --creme: #fff8e9;
+  --ouro: #e2c281;
+  --cereja: #742335;
+  --fita: repeating-linear-gradient(90deg, transparent 0 13px, #e1be746e 13px 14px, transparent 14px 23px, #0b2926a8 23px 32px, transparent 32px 39px, #ddb6798f 39px 40px, transparent 40px 50px), repeating-linear-gradient(0deg, #762636 0 3px, #3f262b 3px 5px, #254339 5px 8px);
+}
+header { background: #fff9ef; border-bottom-color: #ccae78; }
+.basket-top { background: var(--cereja); border-color: var(--cereja); }
+.hero, .photo-mast { position: relative; isolation: isolate; }
+.hero { background: #132f28; }
+.hero::before, .pagina-salgados .photo-mast {
+  background: radial-gradient(ellipse at 19% 32%, #305446, transparent 57%), linear-gradient(115deg, #163b31, #102b26 72%);
+}
+.hero-photo { width: 63%; mask-image: linear-gradient(90deg, transparent, #000 28%); }
+.hero-photo::after { background: linear-gradient(90deg, #173e324c, transparent 45%); }
+.hero::after, .photo-mast::after, footer::before {
+  content: ""; display: block; height: 9px; background: var(--fita); border-block: 1px solid #cfac6d;
+}
+.hero-inside { min-height: clamp(470px, 36.5vw, 565px); }
+.hero-inside::before, .mast-layout::before {
+  content: ""; position: absolute; inset: 13px 15px 21px; pointer-events: none;
+  border: 1px solid #e2bd797d; box-shadow: inset 0 0 0 4px #ffffff03;
+}
+.hero-copy { position: relative; }
+.hero h1 { margin-block: 1.25rem; }
+.hero h1 em { color: #f2d79d; }
+.hero .primary { background: #f9eac8; color: #233a2b; border: 1px solid #e7cc91; }
+.hero .primary:hover { background: #fff8e9; }
+.natal-pendentes {
+  position: absolute; top: 0; left: 36.5%; width: clamp(140px, 17vw, 265px); aspect-ratio: 700 / 317;
+  pointer-events: none; background: url("assets/enfeites-dourados.webp") top center / contain no-repeat;
+}
+.hero-inside::after, .mast-layout::after {
+  content: ""; position: absolute; top: -7px; right: -9px;
+  width: clamp(145px, 17vw, 285px); aspect-ratio: 1.5;
+  background: url("assets/ramo-natal.webp") center / contain no-repeat;
+  pointer-events: none; transform: scaleX(-1);
+}
+.menus { position: relative; }
+.ornament { color: #977038; }
+.ornament i { width: 3.5rem; position: relative; }
+.ornament i:first-child::before, .ornament i:last-child::after {
+  content: ""; position: absolute; right: 0; top: -2px; width: 5px; height: 5px;
+  background: currentColor; transform: rotate(45deg);
+}
+.ornament i:last-child::after { left: 0; right: auto; }
+.menu-card { border-radius: 4px; }
+.menu-card::before {
+  content: ""; position: absolute; inset: 7px; border: 1px solid #e9cd8b94;
+  border-radius: 1px; z-index: 1; pointer-events: none;
+}
+.menu-card.salgados::after { background: linear-gradient(90deg, #112b23f0, #172b21be 32%, #11231c0a 86%); }
+.menu-card.doces::after { background: linear-gradient(90deg, #461623f2, #3f1522bb 32%, #2b111509 86%); }
+.ordering { background: #f2ede0; border-top: 3px double #cbb68e; }
+.ordering h2, .ordering .order-dates { color: var(--pinheiro); }
+footer {
+  position: relative; overflow: hidden; isolation: isolate; background: #17392f;
+  color: #f6e7cb;
+}
+.foot { position: relative; justify-content: space-between; min-height: 170px; padding-right: max(22%, var(--gutter)); }
+.footer-message { text-align: right; }
+.foot .felicitacao { font: italic 500 clamp(2.65rem, 3.6vw, 4.2rem)/1.03 var(--serif); color: #f1d08e; }
+.footer-message p + p { margin-top: .35rem; }
+footer::after {
+  content: ""; position: absolute; pointer-events: none; z-index: -1; top: 8px; right: -14px;
+  width: clamp(145px, 16vw, 235px); aspect-ratio: 1.5; transform: scaleX(-1);
+  background: url("assets/ramo-natal.webp") center / contain no-repeat;
+}
+.pagina-doces .photo-mast {
+  background: radial-gradient(ellipse at 24% 28%, #82394b, transparent 58%), linear-gradient(110deg, #632335, #401322 82%);
+}
+.mast-layout { padding-block: 2.3rem 2.8rem; }
+.mast-layout::after { width: clamp(118px, 13vw, 200px); }
+.mast-pair.doces-art img:only-child { display: block; }
+@media (min-width: 950px) {
+  .photo-mast::before {
+    content: ""; position: absolute; top: 0; left: 39%; pointer-events: none;
+    width: clamp(132px, 12vw, 185px); aspect-ratio: 700 / 317;
+    background: url("assets/enfeites-dourados.webp") center top / contain no-repeat;
+  }
+}
+.mast-pair img { outline-color: #d7b879; }
+.pagina-salgados .collection-heading h2 { color: #284639; }
+.collection-heading h2 {
+  display: flex; align-items: center; gap: .8rem;
+}
+.collection-heading h2::before {
+  content: ""; flex: none; width: .48rem; height: .48rem; background: #a37b41;
+  transform: rotate(45deg); box-shadow: -4px 4px 0 -2px var(--paper), -5px 5px 0 -2px #a37b41;
+}
+.collection + .collection { border-top: 3px double #d8c6a5; }
+.dish-photo { border-radius: 5px; }
+.dialog-head { border-top: 3px double #cbb68e; padding-top: .7rem; }
+@media (min-width: 1600px) {
+  .natal-pendentes { left: 40%; }
+}
+@media (max-width: 900px) {
+  .mast-layout { padding-block: 1.9rem 2.35rem; }
+  .mast-layout::after { width: 105px; }
+}
+@media (max-width: 680px) {
+  .hero-inside { min-height: 504px; padding: 2rem 1.65rem 2.1rem; }
+  .hero-photo { width: 100%; height: 70%; mask-image: linear-gradient(180deg, #000 0 34%, transparent 100%); }
+  .hero-photo::after { background: linear-gradient(180deg, transparent 35%, #142e2675); }
+  .hero::before { background: linear-gradient(120deg, #264a38, #12342b 80%); }
+  .hero h1 { margin-block: .65rem .8rem; }
+  .hero-inside::before, .mast-layout::before { inset: 8px 8px 16px; }
+  .hero-inside::after { width: clamp(118px, 29vw, 162px); top: -4px; right: -6px; }
+  .natal-pendentes { left: 0; top: -2px; width: clamp(100px, 27vw, 145px); }
+  .menu-card { min-height: 202px; }
+  .menu-card::before { inset: 5px; }
+  .menu-card.salgados::after { background: linear-gradient(0deg, #102b23, #112a23ba 48%, #102a220b 95%); }
+  .menu-card.doces::after { background: linear-gradient(0deg, #411421, #421624bd 48%, #4617250b 95%); }
+  .card-copy { padding: 1.15rem .9rem; }
+  .mast-layout { padding: 1.6rem 1.55rem 2rem; }
+  .mast-layout::after { width: 87px; top: -3px; right: -4px; }
+  .foot { padding: 1.65rem 1.5rem; justify-content: flex-start; gap: .85rem 2rem; min-height: 144px; }
+  .footer-message { text-align: left; }
+  footer::after { width: 91px; top: 8px; right: -5px; }
+  .foot .felicitacao { font-size: 2.5rem; }
+}
+@media (max-width: 460px) {
+  .foot { min-height: 160px; flex-direction: column; align-items: flex-start; justify-content: center; padding-left: 1.65rem; }
+  .footer-message { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; }
+  .footer-message p + p { margin: 0; }
+  footer::after { width: 98px; }
+}
+@media (max-width: 365px) {
+  .hero-inside { min-height: 520px; }
+  .card-copy { padding-inline: .72rem; }
+  .menu-card h3 { font-size: 2.05rem; }
+}
+@media print {
+  .photo-mast::after, .mast-layout::before, .mast-layout::after, .natal-pendentes, footer { display: none; }
+  .pagina-doces .photo-mast, .pagina-salgados .photo-mast { background: white; }
+}
+
+.empresa {
+  background: #f7f0e5;
+  border-block: 1px solid #d9c9aa;
+}
+.empresa-layout {
+  display: grid;
+  grid-template-columns: minmax(180px, 265px) minmax(0, 37rem);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2rem, 7vw, 7.5rem);
+  padding-block: clamp(2.6rem, 5vw, 5.25rem);
+}
+.empresa-foto {
+  margin: 0;
+  padding: 8px;
+  background: #fffaf0;
+  border: 1px solid #d8c4a4;
+  box-shadow: 0 8px 20px #492e1710;
+}
+.empresa-foto img { width: 100%; height: auto; }
+.empresa-foto figcaption {
+  padding: .6rem .2rem .2rem;
+  font: italic 500 1.23rem/1.2 var(--serif);
+  text-align: center;
+  color: var(--wine);
+}
+.empresa-texto h2, .local-retirada h2 {
+  font: 500 clamp(2.8rem, 4.3vw, 4.4rem)/1 var(--serif);
+  letter-spacing: -.045em;
+  color: var(--pinheiro);
+  margin: 0 0 1rem;
+}
+.empresa-texto p { margin: 0 0 .85rem; line-height: 1.65; }
+.empresa + .ordering { border-top: 0; background: var(--paper); }
+.foot-links { display: flex; gap: .5rem 1rem; flex-wrap: wrap; align-items: center; }
+.foot-links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: .25rem; font-size: .91rem; }
+@media (max-width: 680px) {
+  .empresa-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+  .empresa-texto { grid-row: 1; }
+  .empresa-foto { width: min(100%, 280px); justify-self: center; }
+  .empresa-foto img { height: 215px; object-fit: cover; object-position: center 52%; }
+  .foot-links { order: 1; }
+}
+
+.local-retirada { border-top: 3px double #dac7a6; background: #f5eee2; }
+.retirada-layout {
+  padding-block: clamp(2.5rem, 5vw, 5rem);
+  display: grid; grid-template-columns: minmax(12rem,.8fr) minmax(0,1.2fr);
+  align-items: center; gap: clamp(1.5rem, 5vw, 6rem);
+}
+.local-retirada address { font-style: normal; font-weight: 600; color: var(--wine); }
+.local-retirada p { margin-block: .75rem 1.25rem; max-width: 42ch; }
+.local-retirada iframe {
+  display: block; width: 100%; height: clamp(280px, 28vw, 380px);
+  border: 1px solid #bfae91; border-radius: 6px; background: #ece6d9;
+}
+.accordions a { text-decoration: underline; text-underline-offset: .22rem; }
+@media (max-width: 680px) { .retirada-layout { grid-template-columns: 1fr; } }
